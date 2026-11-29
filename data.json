@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2026-11-30",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "크리스마스 큐빅 집게핀",
+     "category": "헤어 액세서리",
+     "keyword": "크리스마스 집게핀",
+     "reviews": 3000,
+     "rating": 4.6,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "연말 모임·파티용 시즌 헤어 액세서리라 12월 직전에 수요가 몰려요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%A7%91%EA%B2%8C%ED%95%80",
+     "estimated": true
+    },
+    {
+     "name": "2027 버킷리스트 노트",
+     "category": "문구 잡화",
+     "keyword": "버킷리스트 노트",
+     "reviews": 3000,
+     "rating": 4.7,
+     "priceMin": 5900,
+     "priceMax": 12900,
+     "reason": "새해 계획 수요로 12월에만 검색이 크게 오르는 틈새 시즌템이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%B2%84%ED%82%B7%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EB%85%B8%ED%8A%B8",
+     "estimated": true
+    },
+    {
+     "name": "슬림 크로스 파우치",
+     "category": "가방",
+     "keyword": "크로스 파우치",
+     "reviews": 10000,
+     "rating": 4.5,
+     "priceMin": 7900,
+     "priceMax": 16900,
+     "reason": "폰·카드만 넣는 미니 가방이라 겨울 외출용으로 인기가 꾸준해요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%81%AC%EB%A1%9C%EC%8A%A4%20%ED%8C%8C%EC%9A%B0%EC%B9%98",
+     "estimated": true
+    },
+    {
+     "name": "거울 그립톡",
+     "category": "모바일 액세서리",
+     "keyword": "거울 그립톡",
+     "reviews": 8000,
+     "rating": 4.6,
+     "priceMin": 3900,
+     "priceMax": 8900,
+     "reason": "거울 기능이 더해진 저단가 꾸미기 품목이라 여성 고객 반응이 좋아요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B1%B0%EC%9A%B8%20%EA%B7%B8%EB%A6%BD%ED%86%A1",
+     "estimated": true
+    },
+    {
+     "name": "티타늄 커플 반지",
+     "category": "주얼리 액세서리",
+     "keyword": "티타늄 반지",
+     "reviews": 8000,
+     "rating": 4.5,
+     "priceMin": 8900,
+     "priceMax": 22900,
+     "reason": "변색이 적어 남성·커플 수요가 꾸준하고 연말 선물 검색이 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%8B%B0%ED%83%80%EB%8A%84%20%EB%B0%98%EC%A7%80",
+     "estimated": true
+    },
+    {
+     "name": "무광 집게핀 세트",
+     "category": "헤어 액세서리",
+     "keyword": "무광 집게핀",
+     "reviews": 15000,
+     "rating": 4.6,
+     "priceMin": 4900,
+     "priceMax": 11900,
+     "reason": "차분한 겨울 코디에 맞는 무광 소재라 색상 세트로 묶어 팔기 좋아요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%AC%B4%EA%B4%91%20%EC%A7%91%EA%B2%8C%ED%95%80",
+     "estimated": true
+    },
+    {
+     "name": "사이드미러 성에 방지 커버",
+     "category": "자동차 액세서리",
+     "keyword": "사이드미러 커버",
+     "reviews": 5000,
+     "rating": 4.5,
+     "priceMin": 4900,
+     "priceMax": 11900,
+     "reason": "눈·성에 소식과 함께 검색이 늘어나는 겨울 차량 소품이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%82%AC%EC%9D%B4%EB%93%9C%EB%AF%B8%EB%9F%AC%20%EC%BB%A4%EB%B2%84",
+     "estimated": true
+    },
+    {
+     "name": "투명 인덱스 탭",
+     "category": "문구 잡화",
+     "keyword": "인덱스 탭",
+     "reviews": 15000,
+     "rating": 4.7,
+     "priceMin": 2900,
+     "priceMax": 7900,
+     "reason": "신년 다이어리·학습 정리용 저단가 소모품이라 재구매가 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%9D%B8%EB%8D%B1%EC%8A%A4%20%ED%83%AD",
+     "estimated": true
+    },
+    {
+     "name": "아동 니트 레그워머",
+     "category": "패션잡화",
+     "keyword": "아동 레그워머",
+     "reviews": 5000,
+     "rating": 4.6,
+     "priceMin": 4900,
+     "priceMax": 10900,
+     "reason": "아이 겨울 보온용으로 기온이 떨어지면 검색이 빠르게 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%95%84%EB%8F%99%20%EB%A0%88%EA%B7%B8%EC%9B%8C%EB%A8%B8",
+     "estimated": true
+    },
+    {
+     "name": "진공 압축팩 세트",
+     "category": "여행잡화",
+     "keyword": "진공 압축팩",
+     "reviews": 20000,
+     "rating": 4.5,
+     "priceMin": 6900,
+     "priceMax": 16900,
+     "reason": "겨울 패딩·이불 보관과 여행 짐 줄이기 수요가 겹치는 품목이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%A7%84%EA%B3%B5%20%EC%95%95%EC%B6%95%ED%8C%A9",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
