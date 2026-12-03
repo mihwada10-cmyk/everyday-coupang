@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2026-12-04",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "눈꽃 장식 세트",
+     "category": "시즌 소품",
+     "keyword": "눈꽃 장식",
+     "reviews": 5000,
+     "rating": 4.6,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "크리스마스부터 겨울 내내 쓰는 장식이라 판매 기간이 길고 12월에 수요가 커요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%88%88%EA%BD%83%20%EC%9E%A5%EC%8B%9D",
+     "estimated": true
+    },
+    {
+     "name": "아동 한복 조바위",
+     "category": "모자",
+     "keyword": "조바위",
+     "reviews": 2000,
+     "rating": 4.6,
+     "priceMin": 7900,
+     "priceMax": 16900,
+     "reason": "설 여아 한복 세트와 함께 찾는 품목이라 경쟁이 적을 때 선점하기 좋아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%A1%B0%EB%B0%94%EC%9C%84",
+     "estimated": true
+    },
+    {
+     "name": "방수 롤탑 백팩",
+     "category": "가방",
+     "keyword": "롤탑 백팩",
+     "reviews": 8000,
+     "rating": 4.6,
+     "priceMin": 24900,
+     "priceMax": 49900,
+     "reason": "눈·비에 강한 겨울 출퇴근 가방으로 남녀 공용 수요가 있어요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%A1%A4%ED%83%91%20%EB%B0%B1%ED%8C%A9",
+     "estimated": true
+    },
+    {
+     "name": "키즈폰 실리콘 케이스",
+     "category": "모바일 액세서리",
+     "keyword": "키즈폰 케이스",
+     "reviews": 8000,
+     "rating": 4.6,
+     "priceMin": 5900,
+     "priceMax": 12900,
+     "reason": "크리스마스·입학 선물로 키즈폰을 사는 시기라 케이스 검색이 함께 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%82%A4%EC%A6%88%ED%8F%B0%20%EC%BC%80%EC%9D%B4%EC%8A%A4",
+     "estimated": true
+    },
+    {
+     "name": "손목시계 선물세트",
+     "category": "시계",
+     "keyword": "시계 선물세트",
+     "reviews": 5000,
+     "rating": 4.5,
+     "priceMin": 24900,
+     "priceMax": 59900,
+     "reason": "연말 선물 키워드로 12월 검색이 가장 큰 고단가 품목이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%8B%9C%EA%B3%84%20%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8",
+     "estimated": true
+    },
+    {
+     "name": "자개 집게핀",
+     "category": "헤어 액세서리",
+     "keyword": "자개 집게핀",
+     "reviews": 3000,
+     "rating": 4.6,
+     "priceMin": 6900,
+     "priceMax": 15900,
+     "reason": "설 한복 코디와 전통 선물 수요가 겹쳐 연말부터 검색이 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%9E%90%EA%B0%9C%20%EC%A7%91%EA%B2%8C%ED%95%80",
+     "estimated": true
+    },
+    {
+     "name": "카시트 킥매트",
+     "category": "자동차 액세서리",
+     "keyword": "킥매트",
+     "reviews": 10000,
+     "rating": 4.6,
+     "priceMin": 7900,
+     "priceMax": 16900,
+     "reason": "아이 발에 시트가 더러워지는 걸 막는 실용템이라 리뷰가 많이 쌓여요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%82%A5%EB%A7%A4%ED%8A%B8",
+     "estimated": true
+    },
+    {
+     "name": "졸업 기념 액자",
+     "category": "생활잡화",
+     "keyword": "졸업 액자",
+     "reviews": 3000,
+     "rating": 4.7,
+     "priceMin": 9900,
+     "priceMax": 24900,
+     "reason": "졸업 시즌을 앞두고 사진 선물 수요가 12월부터 시작돼요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%A1%B8%EC%97%85%20%EC%95%A1%EC%9E%90",
+     "estimated": true
+    },
+    {
+     "name": "아동 써지컬 반지",
+     "category": "주얼리 액세서리",
+     "keyword": "아동 반지",
+     "reviews": 5000,
+     "rating": 4.6,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "크리스마스 아이 선물로 저단가 주얼리 수요가 오르는 품목이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%95%84%EB%8F%99%20%EB%B0%98%EC%A7%80",
+     "estimated": true
+    },
+    {
+     "name": "여행 다이어리",
+     "category": "문구 잡화",
+     "keyword": "여행 다이어리",
+     "reviews": 3000,
+     "rating": 4.7,
+     "priceMin": 7900,
+     "priceMax": 16900,
+     "reason": "겨울방학·신년 여행 기록용으로 선물 수요가 있는 감성 문구예요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%97%AC%ED%96%89%20%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
