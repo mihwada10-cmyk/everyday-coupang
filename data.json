@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2026-12-07",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "크리스마스 가렌드 조명 커튼",
+     "category": "시즌 소품",
+     "keyword": "커튼 조명",
+     "reviews": 10000,
+     "rating": 4.5,
+     "priceMin": 9900,
+     "priceMax": 22900,
+     "reason": "창가 연말 장식 수요로 12월 초에 검색이 가장 크게 오르는 품목이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%BB%A4%ED%8A%BC%20%EC%A1%B0%EB%AA%85",
+     "estimated": true
+    },
+    {
+     "name": "아동 한복 꽃신",
+     "category": "패션잡화",
+     "keyword": "꽃신",
+     "reviews": 3000,
+     "rating": 4.6,
+     "priceMin": 9900,
+     "priceMax": 22900,
+     "reason": "설 아이 한복 세트와 함께 찾는 품목이라 12월부터 수요가 오르기 시작해요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%BD%83%EC%8B%A0",
+     "estimated": true
+    },
+    {
+     "name": "퀼팅 노트북 파우치",
+     "category": "가방",
+     "keyword": "퀼팅 파우치",
+     "reviews": 5000,
+     "rating": 4.6,
+     "priceMin": 9900,
+     "priceMax": 19900,
+     "reason": "가벼운 보호용 파우치라 연말 노트북·태블릿 선물 수요와 함께 팔려요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%80%BC%ED%8C%85%20%ED%8C%8C%EC%9A%B0%EC%B9%98",
+     "estimated": true
+    },
+    {
+     "name": "무선 이어폰 키링 케이스",
+     "category": "모바일 액세서리",
+     "keyword": "이어폰 키링 케이스",
+     "reviews": 10000,
+     "rating": 4.5,
+     "priceMin": 4900,
+     "priceMax": 11900,
+     "reason": "가방에 거는 이어폰 케이스라 분실 방지 수요와 꾸미기 수요가 겹쳐요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%9D%B4%EC%96%B4%ED%8F%B0%20%ED%82%A4%EB%A7%81%20%EC%BC%80%EC%9D%B4%EC%8A%A4",
+     "estimated": true
+    },
+    {
+     "name": "써지컬 별 목걸이",
+     "category": "주얼리 액세서리",
+     "keyword": "별 목걸이",
+     "reviews": 8000,
+     "rating": 4.5,
+     "priceMin": 5900,
+     "priceMax": 15900,
+     "reason": "크리스마스 시즌에 별 모티프 검색이 함께 오르는 디자인이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%B3%84%20%EB%AA%A9%EA%B1%B8%EC%9D%B4",
+     "estimated": true
+    },
+    {
+     "name": "골지 니트 헤어밴드",
+     "category": "헤어 액세서리",
+     "keyword": "골지 헤어밴드",
+     "reviews": 5000,
+     "rating": 4.5,
+     "priceMin": 3900,
+     "priceMax": 8900,
+     "reason": "세안·보온 겸용 겨울 헤어 액세서리라 저단가 묶음 판매가 잘 돼요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B3%A8%EC%A7%80%20%ED%97%A4%EC%96%B4%EB%B0%B4%EB%93%9C",
+     "estimated": true
+    },
+    {
+     "name": "차량용 무선 충전 거치대",
+     "category": "자동차 액세서리",
+     "keyword": "차량용 무선 충전기",
+     "reviews": 20000,
+     "rating": 4.5,
+     "priceMin": 19900,
+     "priceMax": 39900,
+     "reason": "연말 선물·신차 구매 시즌에 검색이 오르는 고단가 차량 용품이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EB%AC%B4%EC%84%A0%20%EC%B6%A9%EC%A0%84%EA%B8%B0",
+     "estimated": true
+    },
+    {
+     "name": "원목 연필 세트",
+     "category": "문구 잡화",
+     "keyword": "연필 세트",
+     "reviews": 10000,
+     "rating": 4.7,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "입학 준비 선물 수요가 연말부터 시작되는 저단가 문구예요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%97%B0%ED%95%84%20%EC%84%B8%ED%8A%B8",
+     "estimated": true
+    },
+    {
+     "name": "아동 무릎 담요",
+     "category": "생활잡화",
+     "keyword": "아동 담요",
+     "reviews": 8000,
+     "rating": 4.7,
+     "priceMin": 7900,
+     "priceMax": 16900,
+     "reason": "어린이집 낮잠·차량용 보온 수요로 겨울에 검색이 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%95%84%EB%8F%99%20%EB%8B%B4%EC%9A%94",
+     "estimated": true
+    },
+    {
+     "name": "여행용 칫솔 케이스",
+     "category": "여행잡화",
+     "keyword": "칫솔 케이스",
+     "reviews": 10000,
+     "rating": 4.6,
+     "priceMin": 2900,
+     "priceMax": 6900,
+     "reason": "여행·출장용 저단가 소모품이라 다른 여행 잡화와 묶어 팔기 좋아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%B9%AB%EC%86%94%20%EC%BC%80%EC%9D%B4%EC%8A%A4",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
