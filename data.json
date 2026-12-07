@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2026-12-08",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "크리스마스 리본 와이어",
+     "category": "시즌 소품",
+     "keyword": "리본 와이어",
+     "reviews": 3000,
+     "rating": 4.6,
+     "priceMin": 3900,
+     "priceMax": 8900,
+     "reason": "트리·리스 장식을 직접 꾸미는 고객이 찾는 재료라 12월 초에 수요가 몰려요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%A6%AC%EB%B3%B8%20%EC%99%80%EC%9D%B4%EC%96%B4",
+     "estimated": true
+    },
+    {
+     "name": "설날 아동 한복 가방",
+     "category": "가방",
+     "keyword": "한복 가방",
+     "reviews": 2000,
+     "rating": 4.6,
+     "priceMin": 5900,
+     "priceMax": 13900,
+     "reason": "설 한복 세트와 함께 찾는 복주머니형 가방이라 경쟁이 적을 때 선점하기 좋아요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%95%9C%EB%B3%B5%20%EA%B0%80%EB%B0%A9",
+     "estimated": true
+    },
+    {
+     "name": "퍼 숄더백",
+     "category": "가방",
+     "keyword": "퍼 숄더백",
+     "reviews": 5000,
+     "rating": 4.5,
+     "priceMin": 14900,
+     "priceMax": 29900,
+     "reason": "겨울 소재 가방이라 12월에 판매가 집중되는 시즌 품목이에요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%8D%BC%20%EC%88%84%EB%8D%94%EB%B0%B1",
+     "estimated": true
+    },
+    {
+     "name": "태블릿 키보드 케이스",
+     "category": "모바일 액세서리",
+     "keyword": "키보드 케이스",
+     "reviews": 15000,
+     "rating": 4.5,
+     "priceMin": 19900,
+     "priceMax": 49900,
+     "reason": "연말 태블릿 선물 수요와 함께 검색이 오르는 고단가 액세서리예요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%82%A4%EB%B3%B4%EB%93%9C%20%EC%BC%80%EC%9D%B4%EC%8A%A4",
+     "estimated": true
+    },
+    {
+     "name": "써지컬 진주 목걸이 세트",
+     "category": "주얼리 액세서리",
+     "keyword": "목걸이 세트",
+     "reviews": 8000,
+     "rating": 4.5,
+     "priceMin": 12900,
+     "priceMax": 29900,
+     "reason": "연말 모임·선물 시즌에 세트 구성으로 객단가를 높이기 좋아요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%AA%A9%EA%B1%B8%EC%9D%B4%20%EC%84%B8%ED%8A%B8",
+     "estimated": true
+    },
+    {
+     "name": "크리스마스 루돌프 머리띠",
+     "category": "헤어 액세서리",
+     "keyword": "루돌프 머리띠",
+     "reviews": 5000,
+     "rating": 4.6,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "연말 파티·아이 행사 소품으로 12월에만 수요가 몰리는 시즌템이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%A3%A8%EB%8F%8C%ED%94%84%20%EB%A8%B8%EB%A6%AC%EB%9D%A0",
+     "estimated": true
+    },
+    {
+     "name": "차량용 트렁크 매트",
+     "category": "자동차 액세서리",
+     "keyword": "트렁크 매트",
+     "reviews": 10000,
+     "rating": 4.5,
+     "priceMin": 19900,
+     "priceMax": 49900,
+     "reason": "겨울철 눈·흙 오염 대비 수요로 검색이 오르는 차종별 품목이에요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%8A%B8%EB%A0%81%ED%81%AC%20%EB%A7%A4%ED%8A%B8",
+     "estimated": true
+    },
+    {
+     "name": "새해 다짐 메모패드",
+     "category": "문구 잡화",
+     "keyword": "메모패드",
+     "reviews": 15000,
+     "rating": 4.7,
+     "priceMin": 2900,
+     "priceMax": 7900,
+     "reason": "신년 계획 수요로 12월에 검색이 늘어나는 저단가 문구예요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%A9%94%EB%AA%A8%ED%8C%A8%EB%93%9C",
+     "estimated": true
+    },
+    {
+     "name": "아동 극세사 목도리",
+     "category": "패션잡화",
+     "keyword": "아동 극세사 목도리",
+     "reviews": 5000,
+     "rating": 4.6,
+     "priceMin": 5900,
+     "priceMax": 12900,
+     "reason": "아이 겨울 외출용 보온템이라 기온이 떨어지면 검색이 빠르게 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%95%84%EB%8F%99%20%EA%B7%B9%EC%84%B8%EC%82%AC%20%EB%AA%A9%EB%8F%84%EB%A6%AC",
+     "estimated": true
+    },
+    {
+     "name": "여행용 압축 수건",
+     "category": "여행잡화",
+     "keyword": "압축 수건",
+     "reviews": 10000,
+     "rating": 4.5,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "부피가 작은 일회용 수건이라 여행·캠핑용으로 묶음 구매가 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%95%95%EC%B6%95%20%EC%88%98%EA%B1%B4",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
