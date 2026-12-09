@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2026-12-10",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "크리스마스 파티 가면 세트",
+     "category": "파티 소품",
+     "keyword": "파티 가면",
+     "reviews": 3100,
+     "rating": 4.5,
+     "priceMin": 5900,
+     "priceMax": 14900,
+     "reason": "연말 파티·송년회 소품 검색이 12월 중순에 정점이고 묶음 구매가 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%8C%8C%ED%8B%B0%20%EA%B0%80%EB%A9%B4",
+     "estimated": true
+    },
+    {
+     "name": "겨울용 기모 골프장갑 (양손)",
+     "category": "스포츠 잡화",
+     "keyword": "겨울 골프장갑",
+     "reviews": 4600,
+     "rating": 4.6,
+     "priceMin": 9900,
+     "priceMax": 24900,
+     "reason": "겨울 라운딩 필수품이라 12~2월 검색이 높고 리뷰가 꾸준히 쌓이는 품목이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B2%A8%EC%9A%B8%20%EA%B3%A8%ED%94%84%EC%9E%A5%EA%B0%91",
+     "estimated": true
+    },
+    {
+     "name": "에어팟 맥스 보관 케이스",
+     "category": "전자기기 잡화",
+     "keyword": "에어팟맥스 케이스",
+     "reviews": 2200,
+     "rating": 4.6,
+     "priceMin": 12900,
+     "priceMax": 29900,
+     "reason": "연말 선물로 헤드폰을 산 사람들의 액세서리 동반 구매가 12~1월에 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%97%90%EC%96%B4%ED%8C%9F%EB%A7%A5%EC%8A%A4%20%EC%BC%80%EC%9D%B4%EC%8A%A4",
+     "estimated": true
+    },
+    {
+     "name": "가죽 발레 트레이 (소품 정리)",
+     "category": "인테리어 소품",
+     "keyword": "가죽 트레이",
+     "reviews": 1900,
+     "rating": 4.7,
+     "priceMin": 7900,
+     "priceMax": 19900,
+     "reason": "열쇠·반지·지갑 정리용 감성 소품으로 집들이·연말 선물 수요가 있어요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B0%80%EC%A3%BD%20%ED%8A%B8%EB%A0%88%EC%9D%B4",
+     "estimated": true
+    },
+    {
+     "name": "아동 가방 이름표 키링 (각인형)",
+     "category": "아동 잡화",
+     "keyword": "가방 이름표",
+     "reviews": 2700,
+     "rating": 4.8,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "3월 입학 준비 검색이 12월부터 시작되고 단가가 낮아 추가 구매가 잘 돼요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B0%80%EB%B0%A9%20%EC%9D%B4%EB%A6%84%ED%91%9C",
+     "estimated": true
+    },
+    {
+     "name": "귀달이 기모 볼캡",
+     "category": "모자",
+     "keyword": "귀달이 볼캡",
+     "reviews": 2500,
+     "rating": 4.5,
+     "priceMin": 12900,
+     "priceMax": 22900,
+     "reason": "한파에 귀까지 덮는 방한 모자로 남녀 모두 12~1월 수요가 높아요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B7%80%EB%8B%AC%EC%9D%B4%20%EB%B3%BC%EC%BA%A1",
+     "estimated": true
+    },
+    {
+     "name": "핫팩 보온 파우치 (손난로 주머니)",
+     "category": "생활 잡화",
+     "keyword": "핫팩 파우치",
+     "reviews": 3400,
+     "rating": 4.6,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "핫팩 사용이 늘어나는 한겨울에 같이 사는 저가 소품이라 회전이 빨라요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%95%AB%ED%8C%A9%20%ED%8C%8C%EC%9A%B0%EC%B9%98",
+     "estimated": true
+    },
+    {
+     "name": "투명 PVC 빅 토트백",
+     "category": "가방",
+     "keyword": "투명 가방",
+     "reviews": 3800,
+     "rating": 4.5,
+     "priceMin": 9900,
+     "priceMax": 19900,
+     "reason": "콘서트·시즌그리팅 굿즈 수요가 연말에 몰리고 사계절 꾸준히 검색돼요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%88%AC%EB%AA%85%20%EA%B0%80%EB%B0%A9",
+     "estimated": true
+    },
+    {
+     "name": "손뜨개 DIY 키트 (목도리·모자)",
+     "category": "취미 잡화",
+     "keyword": "뜨개질 키트",
+     "reviews": 5600,
+     "rating": 4.7,
+     "priceMin": 9900,
+     "priceMax": 29900,
+     "reason": "겨울 실내 취미로 리뷰가 많고 연말 선물·커플 아이템으로 함께 검색돼요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%9C%A8%EA%B0%9C%EC%A7%88%20%ED%82%A4%ED%8A%B8",
+     "estimated": true
+    },
+    {
+     "name": "극세사 안경 닦이 10매 세트",
+     "category": "생활 잡화",
+     "keyword": "안경 닦이",
+     "reviews": 9200,
+     "rating": 4.6,
+     "priceMin": 2900,
+     "priceMax": 6900,
+     "reason": "추운 날 김 서림이 잦아 겨울에 판매가 늘고 리뷰가 아주 많은 스테디셀러예요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%95%88%EA%B2%BD%20%EB%8B%A6%EC%9D%B4",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
