@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2026-12-12",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "크리스마스 커플 수면양말 세트",
+     "category": "양말",
+     "keyword": "크리스마스 수면양말",
+     "reviews": 4300,
+     "rating": 4.6,
+     "priceMin": 6900,
+     "priceMax": 15900,
+     "reason": "크리스마스 직전 커플·가족 선물 수요가 몰리고 저가 세트라 묶음 구매가 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%88%98%EB%A9%B4%EC%96%91%EB%A7%90",
+     "estimated": true
+    },
+    {
+     "name": "스키 고글 하드 케이스",
+     "category": "스포츠 잡화",
+     "keyword": "고글 케이스",
+     "reviews": 1600,
+     "rating": 4.6,
+     "priceMin": 7900,
+     "priceMax": 16900,
+     "reason": "스키 시즌 동안 고글 보호용으로 같이 사는 품목이고 경쟁 상품이 적어요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B3%A0%EA%B8%80%20%EC%BC%80%EC%9D%B4%EC%8A%A4",
+     "estimated": true
+    },
+    {
+     "name": "니트 귀마개 헤어밴드",
+     "category": "방한 잡화",
+     "keyword": "귀마개 헤어밴드",
+     "reviews": 2700,
+     "rating": 4.5,
+     "priceMin": 6900,
+     "priceMax": 13900,
+     "reason": "머리 모양을 지키면서 귀를 덮는 방한 소품으로 출퇴근·등교용 수요가 높아요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B7%80%EB%A7%88%EA%B0%9C%20%ED%97%A4%EC%96%B4%EB%B0%B4%EB%93%9C",
+     "estimated": true
+    },
+    {
+     "name": "써지컬 스틸 각인 팔찌 (이니셜·날짜)",
+     "category": "액세서리",
+     "keyword": "각인 팔찌",
+     "reviews": 3500,
+     "rating": 4.7,
+     "priceMin": 9900,
+     "priceMax": 24900,
+     "reason": "크리스마스·연말 기념일 선물로 주문 제작 수요가 12월에 크게 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B0%81%EC%9D%B8%20%ED%8C%94%EC%B0%8C",
+     "estimated": true
+    },
+    {
+     "name": "차량용 김서림 방지 천",
+     "category": "자동차 용품",
+     "keyword": "김서림 방지 천",
+     "reviews": 5100,
+     "rating": 4.4,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "겨울철 앞유리 김 서림 해결용으로 리뷰가 많고 저가라 회전이 빨라요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B9%80%EC%84%9C%EB%A6%BC%20%EB%B0%A9%EC%A7%80%20%EC%B2%9C",
+     "estimated": true
+    },
+    {
+     "name": "감성 필사 노트 (줄지 양장)",
+     "category": "문구 잡화",
+     "keyword": "필사 노트",
+     "reviews": 3000,
+     "rating": 4.7,
+     "priceMin": 6900,
+     "priceMax": 14900,
+     "reason": "새해 필사·기록 습관 만들기 수요로 12월~1월 검색이 오르는 문구예요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%95%84%EC%82%AC%20%EB%85%B8%ED%8A%B8",
+     "estimated": true
+    },
+    {
+     "name": "LED 코르크 와인병 전구",
+     "category": "인테리어 소품",
+     "keyword": "코르크 전구",
+     "reviews": 3900,
+     "rating": 4.5,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "연말 홈파티·크리스마스 무드 소품으로 SNS 노출이 많고 단가가 낮아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%BD%94%EB%A5%B4%ED%81%AC%20%EC%A0%84%EA%B5%AC",
+     "estimated": true
+    },
+    {
+     "name": "아동 장갑 분실방지 연결끈",
+     "category": "아동 잡화",
+     "keyword": "장갑 연결끈",
+     "reviews": 1500,
+     "rating": 4.7,
+     "priceMin": 2900,
+     "priceMax": 6900,
+     "reason": "아이 장갑 잃어버림 방지용으로 겨울에만 반짝 수요가 높고 경쟁이 적어요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%9E%A5%EA%B0%91%20%EC%97%B0%EA%B2%B0%EB%81%88",
+     "estimated": true
+    },
+    {
+     "name": "직물형 스노우 체인 (스노우 삭스)",
+     "category": "자동차 용품",
+     "keyword": "스노우 체인",
+     "reviews": 4800,
+     "rating": 4.5,
+     "priceMin": 39900,
+     "priceMax": 89900,
+     "reason": "첫 눈·한파 예보 때 검색이 급증하고 리뷰가 많은 겨울 필수 차량 용품이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%8A%A4%EB%85%B8%EC%9A%B0%20%EC%B2%B4%EC%9D%B8",
+     "estimated": true
+    },
+    {
+     "name": "보온 도시락 가방 (알루미늄 안감)",
+     "category": "가방",
+     "keyword": "보온 도시락가방",
+     "reviews": 6100,
+     "rating": 4.6,
+     "priceMin": 7900,
+     "priceMax": 16900,
+     "reason": "직장인·학생 도시락 수요로 사계절 꾸준하고 겨울엔 보온용으로 더 찾아요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%B3%B4%EC%98%A8%20%EB%8F%84%EC%8B%9C%EB%9D%BD%EA%B0%80%EB%B0%A9",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
