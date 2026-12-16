@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2026-12-17",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "발 핫팩 (발바닥 붙이는 형)",
+     "category": "생활 잡화",
+     "keyword": "발 핫팩",
+     "reviews": 8100,
+     "rating": 4.5,
+     "priceMin": 7900,
+     "priceMax": 16900,
+     "reason": "한파에 등산·출퇴근용으로 대량 구매가 많고 리뷰가 아주 많은 겨울 소모품이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%B0%9C%20%ED%95%AB%ED%8C%A9",
+     "estimated": true
+    },
+    {
+     "name": "강아지 크리스마스 옷 (산타·루돌프)",
+     "category": "반려 잡화",
+     "keyword": "강아지 크리스마스 옷",
+     "reviews": 4700,
+     "rating": 4.6,
+     "priceMin": 7900,
+     "priceMax": 19900,
+     "reason": "반려견 크리스마스 사진 수요로 12월 중순~성탄절 직전에 검색이 몰려요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%98%B7",
+     "estimated": true
+    },
+    {
+     "name": "와인 선물 가방 (부직포·크라프트)",
+     "category": "선물 포장",
+     "keyword": "와인 가방",
+     "reviews": 3000,
+     "rating": 4.6,
+     "priceMin": 2900,
+     "priceMax": 9900,
+     "reason": "연말 와인 선물 포장용으로 12월 송년회 시즌에 묶음 구매가 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%99%80%EC%9D%B8%20%EA%B0%80%EB%B0%A9",
+     "estimated": true
+    },
+    {
+     "name": "컬러 운동화 끈 (평끈·둥근끈)",
+     "category": "신발 잡화",
+     "keyword": "운동화 끈",
+     "reviews": 6300,
+     "rating": 4.6,
+     "priceMin": 1900,
+     "priceMax": 5900,
+     "reason": "신발 꾸미기·교체용 저가 소모품으로 사계절 꾸준하고 리뷰가 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%9A%B4%EB%8F%99%ED%99%94%20%EB%81%88",
+     "estimated": true
+    },
+    {
+     "name": "신발 탈취볼 (부츠·운동화용)",
+     "category": "신발 잡화",
+     "keyword": "신발 탈취볼",
+     "reviews": 3900,
+     "rating": 4.4,
+     "priceMin": 4900,
+     "priceMax": 12900,
+     "reason": "겨울 부츠 냄새 관리용으로 12~2월에 판매가 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%8B%A0%EB%B0%9C%20%ED%83%88%EC%B7%A8%EB%B3%BC",
+     "estimated": true
+    },
+    {
+     "name": "부츠 키퍼 (롱부츠 쉐이퍼)",
+     "category": "신발 잡화",
+     "keyword": "부츠 키퍼",
+     "reviews": 2500,
+     "rating": 4.6,
+     "priceMin": 4900,
+     "priceMax": 11900,
+     "reason": "롱부츠 보관 필수품으로 겨울 부츠 구매 시즌에 같이 사요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%B6%80%EC%B8%A0%20%ED%82%A4%ED%8D%BC",
+     "estimated": true
+    },
+    {
+     "name": "충전식 니트 보풀 제거기",
+     "category": "생활 잡화",
+     "keyword": "보풀 제거기",
+     "reviews": 9500,
+     "rating": 4.6,
+     "priceMin": 9900,
+     "priceMax": 24900,
+     "reason": "니트·코트 관리용으로 겨울에 판매가 급증하는 리뷰 많은 스테디셀러예요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%B3%B4%ED%92%80%20%EC%A0%9C%EA%B1%B0%EA%B8%B0",
+     "estimated": true
+    },
+    {
+     "name": "정전기 방지 팔찌 (실리콘·메탈)",
+     "category": "액세서리",
+     "keyword": "정전기 팔찌",
+     "reviews": 4300,
+     "rating": 4.3,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "건조한 겨울마다 검색이 크게 늘어나는 시즌 액세서리예요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%A0%95%EC%A0%84%EA%B8%B0%20%ED%8C%94%EC%B0%8C",
+     "estimated": true
+    },
+    {
+     "name": "스키 이너 장갑 (얇은 터치형)",
+     "category": "스포츠 잡화",
+     "keyword": "이너 장갑",
+     "reviews": 2900,
+     "rating": 4.6,
+     "priceMin": 5900,
+     "priceMax": 12900,
+     "reason": "스키·러닝·자전거용 레이어링 장갑으로 겨울 내내 수요가 있어요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%9D%B4%EB%84%88%20%EC%9E%A5%EA%B0%91",
+     "estimated": true
+    },
+    {
+     "name": "교통카드 케이스 키링 (학생용)",
+     "category": "아동 잡화",
+     "keyword": "교통카드 케이스",
+     "reviews": 3600,
+     "rating": 4.7,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "초·중학교 입학 준비 시즌에 맞춰 1~2월까지 검색이 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B5%90%ED%86%B5%EC%B9%B4%EB%93%9C%20%EC%BC%80%EC%9D%B4%EC%8A%A4",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
