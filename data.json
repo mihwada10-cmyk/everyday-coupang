@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2026-12-18",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "이니셜 각인 트리 오너먼트",
+     "category": "크리스마스 장식",
+     "keyword": "이니셜 오너먼트",
+     "reviews": 2100,
+     "rating": 4.7,
+     "priceMin": 4900,
+     "priceMax": 12900,
+     "reason": "가족·커플 이름을 새긴 맞춤 장식으로 성탄절 직전 선물 수요가 높아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%9D%B4%EB%8B%88%EC%85%9C%20%EC%98%A4%EB%84%88%EB%A8%BC%ED%8A%B8",
+     "estimated": true
+    },
+    {
+     "name": "LED 별 조명 (벽걸이·커튼형)",
+     "category": "인테리어 소품",
+     "keyword": "별 조명",
+     "reviews": 4900,
+     "rating": 4.5,
+     "priceMin": 7900,
+     "priceMax": 19900,
+     "reason": "연말 방 꾸미기·파티 조명으로 12월에 검색이 정점을 찍어요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%B3%84%20%EC%A1%B0%EB%AA%85",
+     "estimated": true
+    },
+    {
+     "name": "송년회 상장 트로피 (문구 각인)",
+     "category": "파티 소품",
+     "keyword": "송년회 트로피",
+     "reviews": 1600,
+     "rating": 4.7,
+     "priceMin": 6900,
+     "priceMax": 19900,
+     "reason": "회사·모임 송년회 시상 소품으로 12월 중순~말에 주문이 몰려요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%86%A1%EB%85%84%ED%9A%8C%20%ED%8A%B8%EB%A1%9C%ED%94%BC",
+     "estimated": true
+    },
+    {
+     "name": "골프 헤드커버 (드라이버·우드)",
+     "category": "스포츠 잡화",
+     "keyword": "골프 헤드커버",
+     "reviews": 5200,
+     "rating": 4.6,
+     "priceMin": 12900,
+     "priceMax": 39900,
+     "reason": "연말 골프 선물 1순위 품목 중 하나로 리뷰가 많고 객단가가 좋아요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B3%A8%ED%94%84%20%ED%97%A4%EB%93%9C%EC%BB%A4%EB%B2%84",
+     "estimated": true
+    },
+    {
+     "name": "골프 볼 파우치 (허리 클립형)",
+     "category": "스포츠 잡화",
+     "keyword": "골프 파우치",
+     "reviews": 2800,
+     "rating": 4.6,
+     "priceMin": 6900,
+     "priceMax": 15900,
+     "reason": "골프 선물 세트와 함께 사는 저가 소품으로 묶음 판매에 좋아요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B3%A8%ED%94%84%20%ED%8C%8C%EC%9A%B0%EC%B9%98",
+     "estimated": true
+    },
+    {
+     "name": "경량 접이식 등산 스틱 (2개)",
+     "category": "스포츠 잡화",
+     "keyword": "등산 스틱",
+     "reviews": 7300,
+     "rating": 4.6,
+     "priceMin": 19900,
+     "priceMax": 39900,
+     "reason": "겨울 산행·해돋이 산행 시즌에 수요가 늘고 리뷰가 아주 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%93%B1%EC%82%B0%20%EC%8A%A4%ED%8B%B1",
+     "estimated": true
+    },
+    {
+     "name": "네잎클로버 행운 키링",
+     "category": "키링",
+     "keyword": "네잎클로버 키링",
+     "reviews": 2400,
+     "rating": 4.7,
+     "priceMin": 4900,
+     "priceMax": 12900,
+     "reason": "새해 행운 선물·수험생 선물로 1월까지 꾸준히 검색돼요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%84%A4%EC%9E%8E%ED%81%B4%EB%A1%9C%EB%B2%84%20%ED%82%A4%EB%A7%81",
+     "estimated": true
+    },
+    {
+     "name": "책상 밑 발받침 쿠션",
+     "category": "사무 잡화",
+     "keyword": "발받침",
+     "reviews": 6600,
+     "rating": 4.6,
+     "priceMin": 9900,
+     "priceMax": 24900,
+     "reason": "사무실·공부방 필수품으로 겨울엔 발 보온용으로 더 찾아요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%B0%9C%EB%B0%9B%EC%B9%A8",
+     "estimated": true
+    },
+    {
+     "name": "USB 전기 무릎담요",
+     "category": "생활 잡화",
+     "keyword": "전기 무릎담요",
+     "reviews": 4100,
+     "rating": 4.5,
+     "priceMin": 19900,
+     "priceMax": 39900,
+     "reason": "사무실 난방 보조용으로 한파 시즌에 검색이 급증해요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%A0%84%EA%B8%B0%20%EB%AC%B4%EB%A6%8E%EB%8B%B4%EC%9A%94",
+     "estimated": true
+    },
+    {
+     "name": "USB 미니 가습기 (사무실·차량)",
+     "category": "생활 잡화",
+     "keyword": "미니 가습기",
+     "reviews": 9700,
+     "rating": 4.4,
+     "priceMin": 9900,
+     "priceMax": 24900,
+     "reason": "건조한 겨울에 판매가 크게 늘고 리뷰가 아주 많은 스테디셀러예요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%AF%B8%EB%8B%88%20%EA%B0%80%EC%8A%B5%EA%B8%B0",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
