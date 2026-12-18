@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2026-12-19",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "실링 왁스 스티커 (연하장 봉투용)",
+     "category": "문구 잡화",
+     "keyword": "실링 스티커",
+     "reviews": 3200,
+     "rating": 4.7,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "연말 카드·연하장 포장 꾸미기 수요가 12월 말까지 이어지는 저가 문구예요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%8B%A4%EB%A7%81%20%EC%8A%A4%ED%8B%B0%EC%BB%A4",
+     "estimated": true
+    },
+    {
+     "name": "자개 반지 (전통 문양)",
+     "category": "액세서리",
+     "keyword": "자개 반지",
+     "reviews": 1900,
+     "rating": 4.6,
+     "priceMin": 9900,
+     "priceMax": 22900,
+     "reason": "설날 선물·전통 감성 액세서리로 1월까지 검색이 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%9E%90%EA%B0%9C%20%EB%B0%98%EC%A7%80",
+     "estimated": true
+    },
+    {
+     "name": "써지컬 탄생석 귀걸이",
+     "category": "액세서리",
+     "keyword": "탄생석 귀걸이",
+     "reviews": 2700,
+     "rating": 4.7,
+     "priceMin": 7900,
+     "priceMax": 17900,
+     "reason": "생일·기념일 맞춤 선물로 사계절 꾸준하고 연말에 더 많이 팔려요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%83%84%EC%83%9D%EC%84%9D%20%EA%B7%80%EA%B1%B8%EC%9D%B4",
+     "estimated": true
+    },
+    {
+     "name": "포켓치프 (정장 행커치프)",
+     "category": "남성 잡화",
+     "keyword": "포켓치프",
+     "reviews": 1800,
+     "rating": 4.6,
+     "priceMin": 4900,
+     "priceMax": 12900,
+     "reason": "송년회·결혼식 정장 연출 소품으로 연말 모임 시즌에 수요가 있어요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%8F%AC%EC%BC%93%EC%B9%98%ED%94%84",
+     "estimated": true
+    },
+    {
+     "name": "나비넥타이 (보타이)",
+     "category": "남성 잡화",
+     "keyword": "나비넥타이",
+     "reviews": 2600,
+     "rating": 4.6,
+     "priceMin": 5900,
+     "priceMax": 14900,
+     "reason": "연말 파티·아동 정장 소품으로 12월과 졸업 시즌에 검색이 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%82%98%EB%B9%84%EB%84%A5%ED%83%80%EC%9D%B4",
+     "estimated": true
+    },
+    {
+     "name": "서스펜더 멜빵 (클립형)",
+     "category": "남성 잡화",
+     "keyword": "서스펜더",
+     "reviews": 2300,
+     "rating": 4.5,
+     "priceMin": 7900,
+     "priceMax": 16900,
+     "reason": "파티 의상·데일리 코디 소품으로 남녀 수요가 있고 경쟁이 적은 편이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%84%9C%EC%8A%A4%ED%8E%9C%EB%8D%94",
+     "estimated": true
+    },
+    {
+     "name": "스팽글 클러치백",
+     "category": "가방",
+     "keyword": "스팽글 클러치",
+     "reviews": 2000,
+     "rating": 4.5,
+     "priceMin": 12900,
+     "priceMax": 29900,
+     "reason": "연말 파티·송년회 룩에 맞춘 시즌 가방으로 12월에 검색이 몰려요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%8A%A4%ED%8C%BD%EA%B8%80%20%ED%81%B4%EB%9F%AC%EC%B9%98",
+     "estimated": true
+    },
+    {
+     "name": "LED 투명 풍선 세트",
+     "category": "파티 소품",
+     "keyword": "LED 풍선",
+     "reviews": 3800,
+     "rating": 4.5,
+     "priceMin": 5900,
+     "priceMax": 14900,
+     "reason": "크리스마스·신년 파티 장식으로 SNS 노출이 많고 묶음 구매가 많아요.",
+     "link": "https://www.coupang.com/np/search?q=LED%20%ED%92%8D%EC%84%A0",
+     "estimated": true
+    },
+    {
+     "name": "파티 꽃가루 폭죽 (핸드 팡팡)",
+     "category": "파티 소품",
+     "keyword": "파티 폭죽",
+     "reviews": 4400,
+     "rating": 4.6,
+     "priceMin": 3900,
+     "priceMax": 12900,
+     "reason": "신년 카운트다운·송년회 필수 소품으로 12월 말에 검색이 정점이에요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%8C%8C%ED%8B%B0%20%ED%8F%AD%EC%A3%BD",
+     "estimated": true
+    },
+    {
+     "name": "손목 보호대 (헬스·사무용)",
+     "category": "스포츠 잡화",
+     "keyword": "손목 보호대",
+     "reviews": 8200,
+     "rating": 4.6,
+     "priceMin": 5900,
+     "priceMax": 14900,
+     "reason": "새해 운동 결심 시즌에 판매가 늘고 리뷰가 아주 많은 스테디셀러예요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%86%90%EB%AA%A9%20%EB%B3%B4%ED%98%B8%EB%8C%80",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
