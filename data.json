@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2026-12-20",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "다이어리 밴드형 펜 홀더",
+     "category": "문구 잡화",
+     "keyword": "펜 홀더",
+     "reviews": 2200,
+     "rating": 4.6,
+     "priceMin": 2900,
+     "priceMax": 7900,
+     "reason": "새해 다이어리와 함께 사는 저가 소품으로 12월~1월에 추가 구매가 잘 돼요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%8E%9C%20%ED%99%80%EB%8D%94",
+     "estimated": true
+    },
+    {
+     "name": "포토 아크릴 스탠드 (주문 제작)",
+     "category": "굿즈 잡화",
+     "keyword": "아크릴 스탠드",
+     "reviews": 4600,
+     "rating": 4.7,
+     "priceMin": 5900,
+     "priceMax": 14900,
+     "reason": "연말 선물·팬 굿즈로 검색이 꾸준하고 맞춤 제작이라 단가가 좋아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%95%84%ED%81%AC%EB%A6%B4%20%EC%8A%A4%ED%83%A0%EB%93%9C",
+     "estimated": true
+    },
+    {
+     "name": "포토카드 탑로더 (50매)",
+     "category": "굿즈 잡화",
+     "keyword": "탑로더",
+     "reviews": 6800,
+     "rating": 4.7,
+     "priceMin": 4900,
+     "priceMax": 12900,
+     "reason": "포토카드 보관 필수품으로 리뷰가 아주 많고 연말 앨범 발매 시즌에 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%83%91%EB%A1%9C%EB%8D%94",
+     "estimated": true
+    },
+    {
+     "name": "응원봉 보관 케이스 (하드형)",
+     "category": "굿즈 잡화",
+     "keyword": "응원봉 케이스",
+     "reviews": 3500,
+     "rating": 4.6,
+     "priceMin": 9900,
+     "priceMax": 19900,
+     "reason": "연말 콘서트·시상식 시즌에 검색이 크게 늘어나는 팬 굿즈 잡화예요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%9D%91%EC%9B%90%EB%B4%89%20%EC%BC%80%EC%9D%B4%EC%8A%A4",
+     "estimated": true
+    },
+    {
+     "name": "콘서트용 소형 망원경 (쌍안경)",
+     "category": "취미 잡화",
+     "keyword": "콘서트 망원경",
+     "reviews": 5900,
+     "rating": 4.5,
+     "priceMin": 14900,
+     "priceMax": 39900,
+     "reason": "연말 공연 시즌 필수템으로 리뷰가 많고 객단가가 좋은 편이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%BD%98%EC%84%9C%ED%8A%B8%20%EB%A7%9D%EC%9B%90%EA%B2%BD",
+     "estimated": true
+    },
+    {
+     "name": "퍼즐 액자 (1000피스용)",
+     "category": "취미 잡화",
+     "keyword": "퍼즐 액자",
+     "reviews": 3100,
+     "rating": 4.6,
+     "priceMin": 9900,
+     "priceMax": 24900,
+     "reason": "겨울 실내 취미로 퍼즐 수요가 늘 때 같이 사는 마감용 액자예요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%8D%BC%EC%A6%90%20%EC%95%A1%EC%9E%90",
+     "estimated": true
+    },
+    {
+     "name": "숫자 유화 그리기 DIY (피포페인팅)",
+     "category": "취미 잡화",
+     "keyword": "피포페인팅",
+     "reviews": 8800,
+     "rating": 4.7,
+     "priceMin": 9900,
+     "priceMax": 24900,
+     "reason": "겨울 실내 취미 1순위로 리뷰가 아주 많고 연말 선물로도 팔려요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%94%BC%ED%8F%AC%ED%8E%98%EC%9D%B8%ED%8C%85",
+     "estimated": true
+    },
+    {
+     "name": "아동 비즈 공예 키트 (팔찌 만들기)",
+     "category": "아동 잡화",
+     "keyword": "비즈 공예 키트",
+     "reviews": 4200,
+     "rating": 4.7,
+     "priceMin": 7900,
+     "priceMax": 19900,
+     "reason": "겨울방학 아이 놀거리로 12월 말~2월 검색이 크게 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%B9%84%EC%A6%88%20%EA%B3%B5%EC%98%88%20%ED%82%A4%ED%8A%B8",
+     "estimated": true
+    },
+    {
+     "name": "아동 무지개 스크래치북",
+     "category": "아동 잡화",
+     "keyword": "스크래치북",
+     "reviews": 5100,
+     "rating": 4.7,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "방학 놀이용 저가 상품으로 묶음 구매가 많고 리뷰가 꾸준해요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%8A%A4%ED%81%AC%EB%9E%98%EC%B9%98%EB%B6%81",
+     "estimated": true
+    },
+    {
+     "name": "겨울방학 그림일기장",
+     "category": "문구 잡화",
+     "keyword": "그림일기장",
+     "reviews": 2500,
+     "rating": 4.7,
+     "priceMin": 2900,
+     "priceMax": 6900,
+     "reason": "초등 겨울방학 과제 준비물로 12월 말에 수요가 몰려요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B7%B8%EB%A6%BC%EC%9D%BC%EA%B8%B0%EC%9E%A5",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
