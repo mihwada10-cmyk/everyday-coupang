@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2026-12-22",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "충전식 미니 LED 랜턴",
+     "category": "캠핑 잡화",
+     "keyword": "미니 랜턴",
+     "reviews": 6900,
+     "rating": 4.6,
+     "priceMin": 7900,
+     "priceMax": 19900,
+     "reason": "겨울 캠핑·차박과 정전 대비용으로 리뷰가 많고 사계절 꾸준히 팔려요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%AF%B8%EB%8B%88%20%EB%9E%9C%ED%84%B4",
+     "estimated": true
+    },
+    {
+     "name": "스키·보드 장비 가방",
+     "category": "스포츠 잡화",
+     "keyword": "스키 가방",
+     "reviews": 2400,
+     "rating": 4.5,
+     "priceMin": 19900,
+     "priceMax": 49900,
+     "reason": "스키 시즌 한창인 1~2월에 수요가 이어지고 객단가가 좋은 품목이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%8A%A4%ED%82%A4%20%EA%B0%80%EB%B0%A9",
+     "estimated": true
+    },
+    {
+     "name": "창문 단열 뽁뽁이 (에어캡)",
+     "category": "생활 잡화",
+     "keyword": "뽁뽁이",
+     "reviews": 9900,
+     "rating": 4.5,
+     "priceMin": 4900,
+     "priceMax": 14900,
+     "reason": "한파 때마다 검색이 폭발하는 겨울 대표 단열 상품으로 리뷰가 아주 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%BD%81%EB%BD%81%EC%9D%B4",
+     "estimated": true
+    },
+    {
+     "name": "창문 틈막이 문풍지",
+     "category": "생활 잡화",
+     "keyword": "문풍지",
+     "reviews": 9300,
+     "rating": 4.4,
+     "priceMin": 2900,
+     "priceMax": 9900,
+     "reason": "외풍 차단용 저가 상품으로 12~1월 판매가 크게 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%AC%B8%ED%92%8D%EC%A7%80",
+     "estimated": true
+    },
+    {
+     "name": "암막 단열 커튼",
+     "category": "생활 잡화",
+     "keyword": "단열 커튼",
+     "reviews": 5800,
+     "rating": 4.6,
+     "priceMin": 14900,
+     "priceMax": 39900,
+     "reason": "난방비 절약 수요로 겨울철 검색이 높고 객단가가 좋아요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%8B%A8%EC%97%B4%20%EC%BB%A4%ED%8A%BC",
+     "estimated": true
+    },
+    {
+     "name": "현관 방풍 비닐 커튼",
+     "category": "생활 잡화",
+     "keyword": "방풍 비닐",
+     "reviews": 4600,
+     "rating": 4.4,
+     "priceMin": 9900,
+     "priceMax": 24900,
+     "reason": "현관 외풍 차단용으로 한파 시즌에 검색이 급증해요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%B0%A9%ED%92%8D%20%EB%B9%84%EB%8B%90",
+     "estimated": true
+    },
+    {
+     "name": "수도 동파 방지 보온재",
+     "category": "생활 잡화",
+     "keyword": "동파 방지",
+     "reviews": 3700,
+     "rating": 4.5,
+     "priceMin": 4900,
+     "priceMax": 14900,
+     "reason": "영하권 한파 예보 때 수요가 몰리는 시즌 상품이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%8F%99%ED%8C%8C%20%EB%B0%A9%EC%A7%80",
+     "estimated": true
+    },
+    {
+     "name": "극세사 원형 러그",
+     "category": "인테리어 소품",
+     "keyword": "원형 러그",
+     "reviews": 4100,
+     "rating": 4.6,
+     "priceMin": 12900,
+     "priceMax": 34900,
+     "reason": "겨울 방 꾸미기·바닥 보온용으로 연말 인테리어 수요가 있어요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%9B%90%ED%98%95%20%EB%9F%AC%EA%B7%B8",
+     "estimated": true
+    },
+    {
+     "name": "무전원 자연 가습기 (화분형)",
+     "category": "생활 잡화",
+     "keyword": "자연 가습기",
+     "reviews": 3300,
+     "rating": 4.5,
+     "priceMin": 7900,
+     "priceMax": 19900,
+     "reason": "전기 없이 쓰는 책상용 가습기로 건조한 겨울에 꾸준히 찾아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%9E%90%EC%97%B0%20%EA%B0%80%EC%8A%B5%EA%B8%B0",
+     "estimated": true
+    },
+    {
+     "name": "미끄럼 방지 계단 매트",
+     "category": "생활 잡화",
+     "keyword": "계단 매트",
+     "reviews": 3500,
+     "rating": 4.6,
+     "priceMin": 9900,
+     "priceMax": 29900,
+     "reason": "겨울 미끄럼 사고 예방과 반려동물 가정 수요로 리뷰가 꾸준해요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B3%84%EB%8B%A8%20%EB%A7%A4%ED%8A%B8",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
