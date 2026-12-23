@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2026-12-24",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "발렌타인 하트 선물 상자",
+     "category": "선물 포장",
+     "keyword": "발렌타인 상자",
+     "reviews": 2900,
+     "rating": 4.6,
+     "priceMin": 3900,
+     "priceMax": 12900,
+     "reason": "2월 발렌타인데이 준비 수요가 1월 중순부터 시작돼 미리 등록하기 좋아요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%B0%9C%EB%A0%8C%ED%83%80%EC%9D%B8%20%EC%83%81%EC%9E%90",
+     "estimated": true
+    },
+    {
+     "name": "하트 에나멜 키링",
+     "category": "키링",
+     "keyword": "하트 키링",
+     "reviews": 3100,
+     "rating": 4.6,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "발렌타인·커플 선물용 저가 소품으로 1~2월 검색이 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%95%98%ED%8A%B8%20%ED%82%A4%EB%A7%81",
+     "estimated": true
+    },
+    {
+     "name": "자동 전동 연필깎이",
+     "category": "문구 잡화",
+     "keyword": "자동 연필깎이",
+     "reviews": 8300,
+     "rating": 4.6,
+     "priceMin": 14900,
+     "priceMax": 29900,
+     "reason": "초등 입학 필수 준비물로 1~2월 판매가 정점이고 리뷰가 아주 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%9E%90%EB%8F%99%20%EC%97%B0%ED%95%84%EA%B9%8E%EC%9D%B4",
+     "estimated": true
+    },
+    {
+     "name": "카운트 줄넘기 (아동·성인)",
+     "category": "스포츠 잡화",
+     "keyword": "줄넘기",
+     "reviews": 7900,
+     "rating": 4.6,
+     "priceMin": 4900,
+     "priceMax": 14900,
+     "reason": "새해 운동 결심과 학교 체육 준비물로 1월 검색이 크게 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%A4%84%EB%84%98%EA%B8%B0",
+     "estimated": true
+    },
+    {
+     "name": "TPE 요가매트 (8mm)",
+     "category": "스포츠 잡화",
+     "keyword": "요가매트",
+     "reviews": 9800,
+     "rating": 4.6,
+     "priceMin": 14900,
+     "priceMax": 34900,
+     "reason": "새해 홈트 수요가 1월에 정점을 찍는 리뷰 많은 대표 상품이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%9A%94%EA%B0%80%EB%A7%A4%ED%8A%B8",
+     "estimated": true
+    },
+    {
+     "name": "폼롤러 (스트레칭용)",
+     "category": "스포츠 잡화",
+     "keyword": "폼롤러",
+     "reviews": 8700,
+     "rating": 4.7,
+     "priceMin": 9900,
+     "priceMax": 24900,
+     "reason": "새해 운동 결심 시즌에 요가매트와 함께 사는 스테디셀러예요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%8F%BC%EB%A1%A4%EB%9F%AC",
+     "estimated": true
+    },
+    {
+     "name": "헬스 장갑 (손목 보호형)",
+     "category": "스포츠 잡화",
+     "keyword": "헬스 장갑",
+     "reviews": 6100,
+     "rating": 4.5,
+     "priceMin": 7900,
+     "priceMax": 16900,
+     "reason": "1월 헬스장 등록 시즌에 판매가 늘고 리뷰가 꾸준히 쌓여요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%97%AC%EC%8A%A4%20%EC%9E%A5%EA%B0%91",
+     "estimated": true
+    },
+    {
+     "name": "운동 짐백 (신발 수납형)",
+     "category": "가방",
+     "keyword": "짐백",
+     "reviews": 4500,
+     "rating": 4.6,
+     "priceMin": 19900,
+     "priceMax": 39900,
+     "reason": "헬스장 이용자 필수 가방으로 연초 운동 수요와 함께 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%A7%90%EB%B0%B1",
+     "estimated": true
+    },
+    {
+     "name": "라텍스 저항밴드 세트",
+     "category": "스포츠 잡화",
+     "keyword": "저항밴드",
+     "reviews": 7200,
+     "rating": 4.6,
+     "priceMin": 7900,
+     "priceMax": 19900,
+     "reason": "홈트레이닝 입문 소품으로 새해 시즌에 판매가 급증해요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%A0%80%ED%95%AD%EB%B0%B4%EB%93%9C",
+     "estimated": true
+    },
+    {
+     "name": "러닝 스마트폰 암밴드",
+     "category": "스포츠 잡화",
+     "keyword": "러닝 암밴드",
+     "reviews": 3400,
+     "rating": 4.5,
+     "priceMin": 6900,
+     "priceMax": 14900,
+     "reason": "새해 러닝 시작 수요와 함께 사는 저가 액세서리예요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%9F%AC%EB%8B%9D%20%EC%95%94%EB%B0%B4%EB%93%9C",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
