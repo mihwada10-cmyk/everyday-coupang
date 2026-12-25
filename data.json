@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2026-12-26",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "학교용 흰색 실내화",
+     "category": "아동 잡화",
+     "keyword": "학교 실내화",
+     "reviews": 7100,
+     "rating": 4.6,
+     "priceMin": 5900,
+     "priceMax": 12900,
+     "reason": "초등 입학·새 학기 필수 준비물로 1~2월 검색이 정점을 찍어요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%95%99%EA%B5%90%20%EC%8B%A4%EB%82%B4%ED%99%94",
+     "estimated": true
+    },
+    {
+     "name": "책상 투명 매트 (실리콘)",
+     "category": "문구 잡화",
+     "keyword": "책상 투명 매트",
+     "reviews": 4800,
+     "rating": 4.6,
+     "priceMin": 9900,
+     "priceMax": 24900,
+     "reason": "입학 선물 책상과 함께 사는 품목으로 연초 수요가 높아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%B1%85%EC%83%81%20%ED%88%AC%EB%AA%85%20%EB%A7%A4%ED%8A%B8",
+     "estimated": true
+    },
+    {
+     "name": "좌식 방석 (명절 손님용)",
+     "category": "생활 잡화",
+     "keyword": "좌식 방석",
+     "reviews": 5900,
+     "rating": 4.6,
+     "priceMin": 9900,
+     "priceMax": 29900,
+     "reason": "설 연휴 손님맞이 준비로 1월에 판매가 크게 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%A2%8C%EC%8B%9D%20%EB%B0%A9%EC%84%9D",
+     "estimated": true
+    },
+    {
+     "name": "가족 보드게임 (전연령)",
+     "category": "취미 잡화",
+     "keyword": "가족 보드게임",
+     "reviews": 7400,
+     "rating": 4.7,
+     "priceMin": 14900,
+     "priceMax": 34900,
+     "reason": "설 연휴·겨울방학 실내 놀거리로 검색이 높고 리뷰가 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B0%80%EC%A1%B1%20%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84",
+     "estimated": true
+    },
+    {
+     "name": "접이식 빨래 건조대 (실내용)",
+     "category": "생활 잡화",
+     "keyword": "빨래 건조대",
+     "reviews": 9100,
+     "rating": 4.5,
+     "priceMin": 14900,
+     "priceMax": 39900,
+     "reason": "겨울철 실내 건조 수요로 판매가 꾸준하고 리뷰가 아주 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%B9%A8%EB%9E%98%20%EA%B1%B4%EC%A1%B0%EB%8C%80",
+     "estimated": true
+    },
+    {
+     "name": "커플 매듭 실 팔찌",
+     "category": "액세서리",
+     "keyword": "매듭 팔찌",
+     "reviews": 2900,
+     "rating": 4.6,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "발렌타인 커플 아이템으로 1월부터 검색이 늘고 단가가 낮아요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%A7%A4%EB%93%AD%20%ED%8C%94%EC%B0%8C",
+     "estimated": true
+    },
+    {
+     "name": "하트 호일 풍선 세트",
+     "category": "파티 소품",
+     "keyword": "하트 풍선",
+     "reviews": 4200,
+     "rating": 4.6,
+     "priceMin": 4900,
+     "priceMax": 12900,
+     "reason": "발렌타인·프로포즈 이벤트 장식으로 2월 초에 수요가 몰려요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%95%98%ED%8A%B8%20%ED%92%8D%EC%84%A0",
+     "estimated": true
+    },
+    {
+     "name": "자수 이름표 (다리미 부착)",
+     "category": "아동 잡화",
+     "keyword": "자수 이름표",
+     "reviews": 3100,
+     "rating": 4.7,
+     "priceMin": 5900,
+     "priceMax": 12900,
+     "reason": "어린이집·초등 입학 준비물로 1~2월에 주문이 몰려요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%9E%90%EC%88%98%20%EC%9D%B4%EB%A6%84%ED%91%9C",
+     "estimated": true
+    },
+    {
+     "name": "투명 공책 커버 (5매)",
+     "category": "문구 잡화",
+     "keyword": "공책 커버",
+     "reviews": 2400,
+     "rating": 4.6,
+     "priceMin": 2900,
+     "priceMax": 6900,
+     "reason": "새 학기 교과서·공책 보호용 저가 문구로 묶음 구매가 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B3%B5%EC%B1%85%20%EC%BB%A4%EB%B2%84",
+     "estimated": true
+    },
+    {
+     "name": "학습용 LED 지구본",
+     "category": "문구 잡화",
+     "keyword": "지구본",
+     "reviews": 3600,
+     "rating": 4.6,
+     "priceMin": 19900,
+     "priceMax": 49900,
+     "reason": "초등 입학 선물로 인기가 있고 객단가가 좋은 품목이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%A7%80%EA%B5%AC%EB%B3%B8",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
