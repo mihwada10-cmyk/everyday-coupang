@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2026-12-28",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "경량 등산 배낭 (20~30L)",
+     "category": "가방",
+     "keyword": "등산 배낭",
+     "reviews": 6700,
+     "rating": 4.6,
+     "priceMin": 24900,
+     "priceMax": 59900,
+     "reason": "새해 해돋이·겨울 산행 수요로 연초 검색이 늘고 리뷰가 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%93%B1%EC%82%B0%20%EB%B0%B0%EB%82%AD",
+     "estimated": true
+    },
+    {
+     "name": "휴대용 등산 방석 (발포)",
+     "category": "레저 잡화",
+     "keyword": "등산 방석",
+     "reviews": 3600,
+     "rating": 4.6,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "겨울 산행·캠핑 때 찬 바닥용으로 저가 묶음 구매가 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%93%B1%EC%82%B0%20%EB%B0%A9%EC%84%9D",
+     "estimated": true
+    },
+    {
+     "name": "아동 한복 갓 (남아)",
+     "category": "한복 잡화",
+     "keyword": "아동 갓",
+     "reviews": 1700,
+     "rating": 4.6,
+     "priceMin": 6900,
+     "priceMax": 14900,
+     "reason": "설날 아이 한복 사진 소품으로 1월에 검색이 크게 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%95%84%EB%8F%99%20%EA%B0%93",
+     "estimated": true
+    },
+    {
+     "name": "한지 무드등 (전통 문양)",
+     "category": "인테리어 소품",
+     "keyword": "한지 무드등",
+     "reviews": 2100,
+     "rating": 4.7,
+     "priceMin": 14900,
+     "priceMax": 34900,
+     "reason": "설 선물·외국인 선물용 전통 소품으로 1~2월 수요가 있어요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%95%9C%EC%A7%80%20%EB%AC%B4%EB%93%9C%EB%93%B1",
+     "estimated": true
+    },
+    {
+     "name": "향주머니 사쉐 (옷장·차량용)",
+     "category": "생활 잡화",
+     "keyword": "향주머니",
+     "reviews": 4400,
+     "rating": 4.6,
+     "priceMin": 4900,
+     "priceMax": 12900,
+     "reason": "발렌타인·설 소품 선물로 인기가 있고 재구매가 잦아요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%96%A5%EC%A3%BC%EB%A8%B8%EB%8B%88",
+     "estimated": true
+    },
+    {
+     "name": "번호 자물쇠 (사물함용)",
+     "category": "학용 잡화",
+     "keyword": "번호 자물쇠",
+     "reviews": 5800,
+     "rating": 4.6,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "신학기 사물함 준비물로 2~3월 직전에 판매가 몰려요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%B2%88%ED%98%B8%20%EC%9E%90%EB%AC%BC%EC%87%A0",
+     "estimated": true
+    },
+    {
+     "name": "체육복 드로스트링 가방",
+     "category": "가방",
+     "keyword": "체육복 가방",
+     "reviews": 3900,
+     "rating": 4.6,
+     "priceMin": 5900,
+     "priceMax": 12900,
+     "reason": "중·고 입학 준비물로 1~2월 검색이 늘고 단가가 낮아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%B2%B4%EC%9C%A1%EB%B3%B5%20%EA%B0%80%EB%B0%A9",
+     "estimated": true
+    },
+    {
+     "name": "학습용 LED 스탠드 (눈부심 방지)",
+     "category": "생활 잡화",
+     "keyword": "LED 스탠드",
+     "reviews": 9300,
+     "rating": 4.6,
+     "priceMin": 19900,
+     "priceMax": 49900,
+     "reason": "입학 선물 책상 세트와 함께 사는 대표 품목으로 리뷰가 아주 많아요.",
+     "link": "https://www.coupang.com/np/search?q=LED%20%EC%8A%A4%ED%83%A0%EB%93%9C",
+     "estimated": true
+    },
+    {
+     "name": "노트북 보안 필름 (사생활 보호)",
+     "category": "전자기기 잡화",
+     "keyword": "보안필름",
+     "reviews": 3400,
+     "rating": 4.5,
+     "priceMin": 12900,
+     "priceMax": 29900,
+     "reason": "새 학기·입사 시즌 노트북 구매와 함께 사는 액세서리예요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%B3%B4%EC%95%88%ED%95%84%EB%A6%84",
+     "estimated": true
+    },
+    {
+     "name": "어린이 안전 호루라기 키링",
+     "category": "아동 잡화",
+     "keyword": "호신 호루라기",
+     "reviews": 2200,
+     "rating": 4.7,
+     "priceMin": 2900,
+     "priceMax": 6900,
+     "reason": "초등 입학 안전용품으로 1~2월에 학부모 검색이 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%98%B8%EC%8B%A0%20%ED%98%B8%EB%A3%A8%EB%9D%BC%EA%B8%B0",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
