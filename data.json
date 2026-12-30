@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2026-12-31",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "강아지 한복 (설빔)",
+     "category": "반려 잡화",
+     "keyword": "강아지 한복",
+     "reviews": 3900,
+     "rating": 4.6,
+     "priceMin": 9900,
+     "priceMax": 19900,
+     "reason": "설날 반려견 사진 수요로 1월에 검색이 크게 늘어나는 시즌 상품이에요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80%20%ED%95%9C%EB%B3%B5",
+     "estimated": true
+    },
+    {
+     "name": "고양이 숨숨집 (겨울 쿠션형)",
+     "category": "반려 잡화",
+     "keyword": "숨숨집",
+     "reviews": 6600,
+     "rating": 4.7,
+     "priceMin": 14900,
+     "priceMax": 34900,
+     "reason": "추운 겨울 반려묘 보온용으로 리뷰가 많고 꾸준히 팔려요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%88%A8%EC%88%A8%EC%A7%91",
+     "estimated": true
+    },
+    {
+     "name": "강아지 방한 신발 (미끄럼 방지)",
+     "category": "반려 잡화",
+     "keyword": "강아지 신발",
+     "reviews": 4800,
+     "rating": 4.4,
+     "priceMin": 9900,
+     "priceMax": 24900,
+     "reason": "눈길·염화칼슘 보호용으로 12~2월에 판매가 몰려요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80%20%EC%8B%A0%EB%B0%9C",
+     "estimated": true
+    },
+    {
+     "name": "하트 쿠션 (발렌타인)",
+     "category": "인테리어 소품",
+     "keyword": "하트 쿠션",
+     "reviews": 2300,
+     "rating": 4.6,
+     "priceMin": 9900,
+     "priceMax": 19900,
+     "reason": "발렌타인 선물·커플 방 꾸미기 소품으로 1~2월 검색이 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%95%98%ED%8A%B8%20%EC%BF%A0%EC%85%98",
+     "estimated": true
+    },
+    {
+     "name": "아동 미니 화이트보드 (마커 포함)",
+     "category": "문구 잡화",
+     "keyword": "미니 화이트보드",
+     "reviews": 4400,
+     "rating": 4.6,
+     "priceMin": 5900,
+     "priceMax": 14900,
+     "reason": "초등 입학 학습용으로 받아쓰기·연습에 쓰여 연초 수요가 높아요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%AF%B8%EB%8B%88%20%ED%99%94%EC%9D%B4%ED%8A%B8%EB%B3%B4%EB%93%9C",
+     "estimated": true
+    },
+    {
+     "name": "가죽 핸들커버 (사계절용)",
+     "category": "자동차 용품",
+     "keyword": "가죽 핸들커버",
+     "reviews": 7800,
+     "rating": 4.5,
+     "priceMin": 12900,
+     "priceMax": 29900,
+     "reason": "차량 관리 대표 소모품으로 리뷰가 아주 많고 새해 차량 정비 때 찾아요.",
+     "link": "https://www.coupang.com/np/search?q=%EA%B0%80%EC%A3%BD%20%ED%95%B8%EB%93%A4%EC%BB%A4%EB%B2%84",
+     "estimated": true
+    },
+    {
+     "name": "여성 방한 장화 (기모 안감)",
+     "category": "신발 잡화",
+     "keyword": "방한 장화",
+     "reviews": 3500,
+     "rating": 4.5,
+     "priceMin": 24900,
+     "priceMax": 49900,
+     "reason": "눈 오는 날 출퇴근용으로 1~2월 검색이 급증해요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%B0%A9%ED%95%9C%20%EC%9E%A5%ED%99%94",
+     "estimated": true
+    },
+    {
+     "name": "여성 양가죽 장갑 (터치형)",
+     "category": "방한 잡화",
+     "keyword": "여성 가죽 장갑",
+     "reviews": 4100,
+     "rating": 4.6,
+     "priceMin": 19900,
+     "priceMax": 39900,
+     "reason": "한겨울 출퇴근·선물용으로 꾸준하고 객단가가 좋아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%97%AC%EC%84%B1%20%EA%B0%80%EC%A3%BD%20%EC%9E%A5%EA%B0%91",
+     "estimated": true
+    },
+    {
+     "name": "벽걸이 키재기 자 (스티커형)",
+     "category": "아동 잡화",
+     "keyword": "키재기 자",
+     "reviews": 2900,
+     "rating": 4.7,
+     "priceMin": 6900,
+     "priceMax": 14900,
+     "reason": "새해 아이 성장 기록용으로 연초에 검색이 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%82%A4%EC%9E%AC%EA%B8%B0%20%EC%9E%90",
+     "estimated": true
+    },
+    {
+     "name": "미니 금고 (비밀번호형)",
+     "category": "생활 잡화",
+     "keyword": "미니 금고",
+     "reviews": 3600,
+     "rating": 4.5,
+     "priceMin": 24900,
+     "priceMax": 49900,
+     "reason": "세뱃돈·귀중품 보관용으로 설 시즌에 관심이 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%AF%B8%EB%8B%88%20%EA%B8%88%EA%B3%A0",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
