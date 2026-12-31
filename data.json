@@ -1,6 +1,132 @@
 {
  "days": [
   {
+   "date": "2027-01-01",
+   "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
+   "items": [
+    {
+     "name": "마사지볼 (땅콩볼 세트)",
+     "category": "스포츠 잡화",
+     "keyword": "마사지볼",
+     "reviews": 7100,
+     "rating": 4.7,
+     "priceMin": 4900,
+     "priceMax": 12900,
+     "reason": "새해 홈트·스트레칭 수요로 1월 검색이 크게 늘고 리뷰가 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%A7%88%EC%82%AC%EC%A7%80%EB%B3%BC",
+     "estimated": true
+    },
+    {
+     "name": "홈트 스텝박스 (높이 조절)",
+     "category": "스포츠 잡화",
+     "keyword": "스텝박스",
+     "reviews": 4300,
+     "rating": 4.6,
+     "priceMin": 19900,
+     "priceMax": 39900,
+     "reason": "새해 다이어트 시즌 대표 홈트 기구로 1월에 판매가 몰려요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%8A%A4%ED%85%9D%EB%B0%95%EC%8A%A4",
+     "estimated": true
+    },
+    {
+     "name": "소프트 덤벨 (1~5kg)",
+     "category": "스포츠 잡화",
+     "keyword": "덤벨",
+     "reviews": 8800,
+     "rating": 4.7,
+     "priceMin": 7900,
+     "priceMax": 29900,
+     "reason": "홈트 입문 필수품으로 연초에 판매가 급증하는 스테디셀러예요.",
+     "link": "https://www.coupang.com/np/search?q=%EB%8D%A4%EB%B2%A8",
+     "estimated": true
+    },
+    {
+     "name": "층간소음 퍼즐매트 (아동)",
+     "category": "생활 잡화",
+     "keyword": "퍼즐매트",
+     "reviews": 9200,
+     "rating": 4.6,
+     "priceMin": 14900,
+     "priceMax": 49900,
+     "reason": "겨울방학 실내 놀이와 층간소음 대비로 리뷰가 아주 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%8D%BC%EC%A6%90%EB%A7%A4%ED%8A%B8",
+     "estimated": true
+    },
+    {
+     "name": "분리형 훌라후프",
+     "category": "스포츠 잡화",
+     "keyword": "훌라후프",
+     "reviews": 6500,
+     "rating": 4.5,
+     "priceMin": 9900,
+     "priceMax": 24900,
+     "reason": "새해 다이어트 결심 시즌에 1~2월 검색이 높아요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%9B%8C%EB%9D%BC%ED%9B%84%ED%94%84",
+     "estimated": true
+    },
+    {
+     "name": "LED 하트 조명 (네온형)",
+     "category": "인테리어 소품",
+     "keyword": "하트 조명",
+     "reviews": 2700,
+     "rating": 4.6,
+     "priceMin": 9900,
+     "priceMax": 22900,
+     "reason": "발렌타인 이벤트·방 꾸미기 소품으로 2월 초까지 수요가 늘어요.",
+     "link": "https://www.coupang.com/np/search?q=%ED%95%98%ED%8A%B8%20%EC%A1%B0%EB%AA%85",
+     "estimated": true
+    },
+    {
+     "name": "아동 이름 각인 연필 (12자루)",
+     "category": "문구 잡화",
+     "keyword": "이름 연필",
+     "reviews": 4000,
+     "rating": 4.8,
+     "priceMin": 6900,
+     "priceMax": 14900,
+     "reason": "초등 입학 선물·준비물로 1~2월에 맞춤 주문이 몰려요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%9D%B4%EB%A6%84%20%EC%97%B0%ED%95%84",
+     "estimated": true
+    },
+    {
+     "name": "아동 소음 차단 헤드폰형 귀마개",
+     "category": "아동 잡화",
+     "keyword": "아동 귀마개 헤드폰",
+     "reviews": 2400,
+     "rating": 4.6,
+     "priceMin": 12900,
+     "priceMax": 24900,
+     "reason": "공연·비행기 이동 시 아이 귀 보호용으로 설 연휴 이동 때 찾아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%95%84%EB%8F%99%20%EA%B7%80%EB%A7%88%EA%B0%9C%20%ED%97%A4%EB%93%9C%ED%8F%B0",
+     "estimated": true
+    },
+    {
+     "name": "USB 신발 건조기",
+     "category": "생활 잡화",
+     "keyword": "신발 건조기",
+     "reviews": 7600,
+     "rating": 4.5,
+     "priceMin": 12900,
+     "priceMax": 29900,
+     "reason": "눈길에 젖은 신발을 말리는 겨울 필수품으로 리뷰가 아주 많아요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%8B%A0%EB%B0%9C%20%EA%B1%B4%EC%A1%B0%EA%B8%B0",
+     "estimated": true
+    },
+    {
+     "name": "패딩 세탁망 (대형)",
+     "category": "생활 잡화",
+     "keyword": "세탁망",
+     "reviews": 6800,
+     "rating": 4.6,
+     "priceMin": 3900,
+     "priceMax": 9900,
+     "reason": "겨울 패딩 세탁 시즌에 저가 묶음 판매가 잘 되는 생활 잡화예요.",
+     "link": "https://www.coupang.com/np/search?q=%EC%84%B8%ED%83%81%EB%A7%9D",
+     "estimated": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "note": "리뷰 수·평점은 쿠팡 상위 노출 상품들의 대략적인 규모예요(추정). 등록 전에 검색 링크에서 실제 경쟁 상품을 확인해 주세요.",
    "items": [
